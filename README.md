@@ -1,7 +1,7 @@
 # Hello, I'm Paulo 👋
 
 👨‍💻 Computer Engineer student at UTFPR<br/>
-🌐 Technologies enthusiast, interested in full-stack web development<br />
+🌐 Technologies enthusiast, interested in Data Engineering<br />
 🛠️ Always learning and experimenting with new frameworks, tools, and APIs<br />
 
 ## 🖥️Tech Stack
@@ -16,6 +16,7 @@
 ### Databases
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 ### Frameworks and Libraries
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
